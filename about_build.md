@@ -47,6 +47,6 @@ The AI wrote most of the first draft of the code. The product is still ours, bec
 
 - **Domain framing.** We decided which filling to use, the complexities of the summaries', and how the AI overall functioned within the app.
 - **Testing.** We tested the app with good and fulcty data to test the Antigrivaty code and see where the appl fails. Then we fixed any aspects of the app that failed testing.
-- "Review and Changes:** We reviewed the peer feedback and determined what should or shouldn't be included based on the feedback we received. We decdied what changes to implement rather than the AI deciding this for us. 
+- **Review and Changes:** We reviewed the peer feedback and determined what should or shouldn't be included based on the feedback we received. We decdied what changes to implement rather than the AI deciding this for us. 
 
 
