@@ -19,7 +19,7 @@ About **11 hours** in total: roughly 5 for Mya and 6 for Elizabeth.
 
 ---
 
-### Our Best Ideas (human judgment, not AI defaults)
+### Our Best Ideas (Human Judgment, Not AI Defaults)
 
 - **The domain.** We focused on 10-k fillings because this is the information that most people even accountants focus on when reviewing and understanding a company because it provides a holistic review of a companies financial standing. 
 - **Peer-review changes we chose to act on:** When going through feedbeck we felt the URL would really improve our app, so we decdied that feedback and implemnt it within our project
@@ -34,9 +34,9 @@ About **11 hours** in total: roughly 5 for Mya and 6 for Elizabeth.
 - **Responsiveness:** Antigravity was able to take our comments and implement them within our code. It was very responsive in the changes we wanted to make and had good interpretations. 
 ---
 
-### Where Antigravity Struggled (and how we stepped in)
+### Where Antigravity Struggled (And How We Stepped In)
 
- -**Errors:** Errors weren't often but when they did occur, they weren't clear, so it took time to understand the error and fix it. We updated the code to tell when there is an error and also made the error aware to Antigravity so we could the tips to fix it. 
+- **Errors:** Errors weren't often but when they did occur, they weren't clear, so it took time to understand the error and fix it. We updated the code to tell when there is an error and also made the error aware to Antigravity so we could the tips to fix it. 
 - **A control that did nothing.** The length slider did not have much of an effect on the actual length of the text, and we fixed to make sure it actually worked.
 - **Aunthethification Check:** The app would sometime hallucinate figures from the data, so now the app actually verifies the data is actually there. 
 ---
