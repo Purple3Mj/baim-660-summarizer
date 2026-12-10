@@ -8,7 +8,7 @@ This app summarizes long SEC filings and business reports, then checks its own o
 
 ### Time Investment
 
-About **11 hours** in total: roughly 6 for Mya and 6 for Elizabeth.
+About **12 hours** in total: roughly 6 for Mya and 6 for Elizabeth.
 
 | Phase | Hours |
 | :--- | :--- |
@@ -48,6 +48,6 @@ The AI wrote most of the first draft of the code. The product is still ours, bec
 - **Domain framing:** We decided which filing to use, the complexities of the summaries, and how the AI overall functioned within the app.
 - **Testing:** We tested the app with bad and factual data to test the Antigravity code and see where the app failed. We then fixed any aspects of the app that failed testing.
 - **Review and changes:** We reviewed the peer feedback and determined what should or should not be included based on the feedback we received. We decided what changes to implement rather than the AI deciding this for us.
-- **Security:** We made sure documents can't add hidden code to the page, because the app treats all text from a filing as plain text. When the app downloads a web page, it gives up if the page takes too long, and it tells the SEC who we are, as the SEC requires. Uploaded files have a size limit, so no one can crash the app with a huge file.
+- **Security:**We made sure documents can't add hidden code to the page, because the app treats all text from a filing as plain text. The web link box only opens normal public websites, so no one can use it to reach private or internal systems. When the app downloads a page, it gives up if the page takes too long or is too large, and it tells the SEC who we are, as the SEC requires. Uploaded files have a size limit, and ZIP files are checked before opening, so no one can crash the app with a huge file. The SEC API key is never put in a web address, so it can't leak into logs.
 
 
