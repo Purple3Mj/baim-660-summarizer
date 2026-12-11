@@ -22,7 +22,7 @@ About **12 hours** in total: roughly 6 for Mya and 6 for Elizabeth.
 ### Our Best Ideas (Human Judgment, Not AI Defaults)
 
 - **The domain:** We focused on 10-k fillings because this is the information that most people even accountants focus on when reviewing and understanding a company because it provides a holistic review of a companies financial standing. 
-- **Peer-review changes we chose to act on:** When going through feedback we felt the URL would really improve our app, so we decidied that feedback and implemnte it within our project.
+- **Peer-review changes we chose to act on:** When going through feedback we felt the URL would really improve our app, so we decided that feedback and implement it within our project.
 - **Design:** We picked certain colors to make sure the app is easier to read the summarizer and make the app more aesthetically pleasing. 
 
 ---
@@ -48,6 +48,6 @@ The AI wrote most of the first draft of the code. The product is still ours, bec
 - **Domain framing:** We decided which filing to use, the complexities of the summaries, and how the AI overall functioned within the app.
 - **Testing:** We tested the app with bad and factual data to test the Antigravity code and see where the app failed. We then fixed any aspects of the app that failed testing.
 - **Review and changes:** We reviewed the peer feedback and determined what should or should not be included based on the feedback we received. We decided what changes to implement rather than the AI deciding this for us.
-- **Security:**We made sure documents can't add hidden code to the page, because the app treats all text from a filing as plain text. The web link box only opens normal public websites, so no one can use it to reach private or internal systems. When the app downloads a page, it gives up if the page takes too long or is too large, and it tells the SEC who we are, as the SEC requires. Uploaded files have a size limit, and ZIP files are checked before opening, so no one can crash the app with a huge file. The SEC API key is never put in a web address, so it can't leak into logs.
+- **Security:** We made sure documents can't add hidden code to the page, because the app treats all text from a filing as plain text. The web link box only opens normal public websites, so no one can use it to reach private or internal systems. When the app downloads a page, it gives up if the page takes too long or is too large, and it tells the SEC who we are, as the SEC requires. Uploaded files have a size limit, and ZIP files are checked before opening, so no one can crash the app with a huge file. The SEC API key is never put in a web address, so it can't leak into logs.
 
 
